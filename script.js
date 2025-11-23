@@ -19,6 +19,7 @@ const form = document.getElementById('preferences-form');
 
 // added the event listener to the form to prevent the submit action from happening.
 form.addEventListener('submit', event => {
+  event.alert("Preferences saved");
    event.preventDefault();
 })
 
