@@ -28,4 +28,3 @@ localStorage.setItem('name', 'name');
 localStorage.setItem('background-color', " ");
 localStorage.setItem('foreground-color', " ");
 
-userName.innerText += localStorage.getItem('name');
