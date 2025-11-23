@@ -10,10 +10,22 @@
 // immediately apply them. Make sure you also notify the user somehow that the preferences
 // were saved.
 
-const name = document.getElementById('name');
 
+// creating a variable that has the value of the name input area
+const userName = document.getElementById('name');
+
+// creating a form variable that has the value of the preference-form id to tie it to it.
 const form = document.getElementById('preferences-form');
 
+// added the event listener to the form to prevent the submit action from happening.
 form.addEventListener('submit', event => {
-    event.preventDefault();
+   event.preventDefault();
 })
+
+//saving the inputed values in the form.
+
+localStorage.setItem('name', 'name');
+localStorage.setItem('background-color', " ");
+localStorage.setItem('foreground-color', " ");
+
+userName.innerText += localStorage.getItem('name');
